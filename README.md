@@ -1,17 +1,22 @@
 # My Blog
 
-This is my personal blog project.
+This is the project documentation for my blog application.
+
+## Features
+- Lightweight and fast
+- Easy to deploy
+- Customizable themes
 
 ## Installation
 
-Run the following command to install dependencies:
-```bash
+To install the requirements, run:
+```
 pip install -r requirements.txt
 ```
 
 ## Usage
 
-Run the application using:
-```bash
-python app.py
+To run the application, execute:
+```
+python main.py
 ```
